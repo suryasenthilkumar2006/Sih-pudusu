@@ -1,0 +1,9 @@
+streamlit>=1.20
+pandas
+plotly
+wordcloud
+matplotlib
+fpdf
+PyPDF2
+requests
+Pillow
